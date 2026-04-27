@@ -1,5 +1,4 @@
-# API Portfolio Project
-This project demonstrates API coding best practices using Python and FastAPI.
-
-This project was built from examples from the book 
- [Hands-On APIs For API and Data Science](https://handsonapibook.com/).
+# Projekt Portfolio API
+Ten projekt demonstruje najlepsze praktyki kodowania API z użyciem Pythona i FastAPI.
+Ten projekt został zbudowany na podstawie przykładów z książki [Hands-On APIs For API
+and Data Science](https://hands-on-api-book.com).
